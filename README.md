@@ -1,2 +1,3 @@
-# Roller-Madness
- Imagine you are a ball trying to collect coins while being on a squared obstacle map with a bunch of enemies falling on you. That's Roller Madness. Collect 5 coins to win the level. There are two levels in this project/game.
+# Roller Madness
+
+Roll a ball through an obstacle course while dodging enemies that fall from above. Collect five coins to complete each of the two levels.
