@@ -1,3 +1,11 @@
 # Roller Madness
 
-Roll a ball through an obstacle course while dodging enemies that fall from above. Collect five coins to complete each of the two levels.
+Guide a ball around obstacles while enemies drop onto the course from above.
+
+![Roller Madness illustration](docs/project-overview.svg)
+
+## Two levels, one goal
+
+Collect five coins to finish each level. The challenge is deciding when to head straight for a coin and when to take a safer route.
+
+The player has to watch both the route ahead and what is falling into it.
